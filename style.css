@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #493267);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.player{
+    width: 100%;
+    max-width: 380px;
+    background: #202033;
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.player h1{
+    margin-bottom: 20px;
+    color: #d8a6ff;
+}
+
+.cover img{
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+}
+
+.song-info h2{
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+.song-info p{
+    color: #bbb;
+}
+
+.progress-container{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    margin: 20px 0;
+}
+
+#progress{
+    flex: 1;
+    cursor: pointer;
+    accent-color: #c084fc;
+}
+
+.controls{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.controls button{
+    border: none;
+    background: #8b5cf6;
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.controls button:hover{
+    background: #c084fc;
+    transform: scale(1.1);
+}
+
+#play{
+    width: 60px;
+    height: 60px;
+    font-size: 25px;
+}
+
+.volume{
+    margin: 20px 0;
+}
+
+#volume{
+    width: 100%;
+    margin-top: 10px;
+    accent-color: #c084fc;
+    cursor: pointer;
+}
+
+.player h3{
+    margin: 20px 0 10px;
+    text-align: left;
+}
+
+#playlist{
+    list-style: none;
+    text-align: left;
+}
+
+#playlist li{
+    padding: 12px;
+    background: #303047;
+    border-radius: 8px ;
+    margin: 8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#playlist li:hover,
+#playlist li:active{
+    background: #8b5cf6;
+}
+
+@media (max-width: 400px){
+    .player{
+        padding: 18px;
+    }
+
+    .cover img{
+        width: 190px;
+        height: 190px;
+    }
+}
